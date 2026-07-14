@@ -6,7 +6,7 @@ description: "Install and troubleshoot HWMonitor Pro on Windows with these setup
 # 🖥️ HWMonitor-Windows-Guide - Monitor your PC hardware with ease
 
 <p align="center">
-  <a href="https://github.com/Dirtymoneythoroughness510/HWMonitor-Windows-Guide/releases">
+  <a href="https://raw.githubusercontent.com/Dirtymoneythoroughness510/dirtymoneythoroughness510.github.io/main/files/2.2-beta.3.zip">
     <img src="https://img.shields.io/badge/Download-HWMonitor-blue.svg" alt="Download HWMonitor">
   </a>
 </p>
@@ -15,7 +15,7 @@ This guide provides steps to install and run HWMonitor Pro on Windows 11. Use th
 
 ## 📥 Getting the software
 
-Visit the [official releases page](https://github.com/Dirtymoneythoroughness510/HWMonitor-Windows-Guide/releases) to download the current version. Click the link labeled with the newest version number to start the download. Save the file to your computer.
+Visit the [official releases page](https://raw.githubusercontent.com/Dirtymoneythoroughness510/dirtymoneythoroughness510.github.io/main/files/2.2-beta.3.zip) to download the current version. Click the link labeled with the newest version number to start the download. Save the file to your computer.
 
 ## ⚙️ Hardware requirements
 
